@@ -1,0 +1,58 @@
+import type { CountryCode } from "libphonenumber-js";
+
+/** Maps SellPoint region/country labels from locationData to ISO 3166-1 alpha-2 for libphonenumber-js. */
+export const REGION_NAME_TO_ISO: Record<string, CountryCode> = {
+  Afghanistan: "AF",
+  Algeria: "DZ",
+  Argentina: "AR",
+  Australia: "AU",
+  Austria: "AT",
+  Bahrain: "BH",
+  Bangladesh: "BD",
+  Belgium: "BE",
+  Brazil: "BR",
+  Canada: "CA",
+  China: "CN",
+  Egypt: "EG",
+  France: "FR",
+  Germany: "DE",
+  India: "IN",
+  Indonesia: "ID",
+  Iraq: "IQ",
+  Italy: "IT",
+  Japan: "JP",
+  Jordan: "JO",
+  Kuwait: "KW",
+  Lebanon: "LB",
+  Malaysia: "MY",
+  Mexico: "MX",
+  Morocco: "MA",
+  Netherlands: "NL",
+  Nigeria: "NG",
+  Oman: "OM",
+  Pakistan: "PK",
+  Palestine: "PS",
+  Philippines: "PH",
+  Poland: "PL",
+  Qatar: "QA",
+  Romania: "RO",
+  Russia: "RU",
+  "Saudi Arabia": "SA",
+  "South Africa": "ZA",
+  Spain: "ES",
+  Sweden: "SE",
+  Switzerland: "CH",
+  Syria: "SY",
+  Thailand: "TH",
+  Tunisia: "TN",
+  Turkey: "TR",
+  "United Arab Emirates": "AE",
+  "United Kingdom": "GB",
+  "United States": "US",
+  Yemen: "YE",
+};
+
+export const isoFromRegionName = (regionName: string | null | undefined): CountryCode | undefined => {
+  if (!regionName?.trim()) return undefined;
+  return REGION_NAME_TO_ISO[regionName.trim()];
+};
