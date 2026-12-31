@@ -1,5 +1,5 @@
 {
   "name": "my-app",
-  "main": "dist/index.js",
+  "main": "dist/app/index.js",
   "compatibility_date": "2026-12-27"
 }
